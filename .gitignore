@@ -1,0 +1,9 @@
+# Audio, voice-over and video files are not part of this repo (the lesson video is on YouTube)
+*.wav
+*.m4a
+*.mp3
+*.aac
+*.mp4
+*.mov
+*.srt
+capcut-project/
