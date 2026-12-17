@@ -1,18 +1,15 @@
 # WordPress on cPanel — Hands-on Lab
 
-![Banner](assets/banner.jpg)
-
 A step-by-step, hands-on lab that teaches students how to deploy a **WordPress** website on shared hosting using **cPanel** and **WP Toolkit** — from creating the MySQL database and user to logging in to the live site.
 
 Built and taught at **Africa Tech Lab** · Lab language: **Somali (Af-Soomaali)** · Video: 6:43 with Somali voice-over and on-screen captions
 
 ## ▶️ Watch the lesson
 
-[![Sida WordPress loogu Rakibo cPanel-ka — Af-Soomaali](assets/thumbnail.jpg)](https://www.youtube.com/watch?v=ELaZxckZCt8)
+[![Sida WordPress loogu Rakibo cPanel-ka — Af-Soomaali](https://img.youtube.com/vi/ELaZxckZCt8/maxresdefault.jpg)](https://www.youtube.com/watch?v=ELaZxckZCt8)
 
 **YouTube:** https://www.youtube.com/watch?v=ELaZxckZCt8
 
-![Lab preview](assets/preview.jpg)
 
 ---
 
